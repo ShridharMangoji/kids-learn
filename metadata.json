@@ -1,0 +1,7 @@
+{
+  "name": "Kids Learn",
+  "description": "Interactive English, words, and numbers learning app for kids with colorful games, encouraging mascot rewards, voice audio, and child-safe ads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
